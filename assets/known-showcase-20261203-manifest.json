@@ -1,0 +1,98 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "Known live prototype known-app-omega.vercel.app captured 3 Dec 2026 with its sample family",
+ "files": {
+  "known-deck-01.jpg": {
+   "bytes": 133195,
+   "sha256": "441cd1b5f9cc7865da045ad726f23df2e3401ae2f19aa9e4fb98db55f6eadea2"
+  },
+  "known-deck-02.jpg": {
+   "bytes": 171736,
+   "sha256": "828e59f739547a40394c6e059b20ce76f3d75e96231c4db93d8e2f63830933c8"
+  },
+  "known-deck-04.jpg": {
+   "bytes": 202958,
+   "sha256": "19c7b17de277c7037ad7bcb6d78847bb9aeec3681e529e4217655580b06d197b"
+  },
+  "known-deck-05.jpg": {
+   "bytes": 199079,
+   "sha256": "b4fcbab7c79b8381b6142717cda243e0ad6dfc7693c2a5cde298150bc94d8d67"
+  },
+  "known-deck-06.jpg": {
+   "bytes": 212171,
+   "sha256": "58e4229e15bcc39d9fc6c5dd79f8fccc001e9ad96086c760c3aaf5602c8b5dac"
+  },
+  "known-deck-08.jpg": {
+   "bytes": 224550,
+   "sha256": "134bc76bed0d893eda72f6cdaca6a5d2add813aa1c89439a821f34779da3ca1c"
+  },
+  "known-deck-11.jpg": {
+   "bytes": 222040,
+   "sha256": "1231243ae0946cf00617fdfe0c935b149d6e56bd0d74b43ee769ab3ff73073b9"
+  },
+  "known-deck-12.jpg": {
+   "bytes": 236350,
+   "sha256": "821043cc3ad6639c2d0cee62ef6d1d5780ee4071cdba1b4b56460d1c21abf7dd"
+  },
+  "known-deck-14.jpg": {
+   "bytes": 204566,
+   "sha256": "2611718118bbe5e493c45eb1e07edcba242a46a6387228eafbf1ac58550cf224"
+  },
+  "known-deck-16.jpg": {
+   "bytes": 186002,
+   "sha256": "c7348a208e043501e478703ae60c48c156d2412ca18a616e702b052290186f75"
+  },
+  "known-deck-17.jpg": {
+   "bytes": 173271,
+   "sha256": "38a4c5c19fb94a3a3e275455f62715b89ce7981048b95a9dbe548b1c47f6ecce"
+  },
+  "known-deck-18.jpg": {
+   "bytes": 160344,
+   "sha256": "62ea470b3c78017711ad9466907afee36131da0d7ee11b45bf3ecc99223da07e"
+  },
+  "known-feature-1-20261203.png": {
+   "bytes": 368546,
+   "sha256": "71d1cfa3f7f12a7068e519db53fa928dfa2591b3a1466d0e94e4e13164cf008c"
+  },
+  "known-feature-2-20261203.png": {
+   "bytes": 480968,
+   "sha256": "d04af09e500fb16077d2d03100894401f9d3f48f213d33d68c61976c627ca5db"
+  },
+  "known-feature-3-20261203.png": {
+   "bytes": 441538,
+   "sha256": "fa718b50e21bf1491de7c29a6c3fbd6b4b1aa9adbcabbff7264242100116fad4"
+  },
+  "known-film-20261203-9x16.mp4": {
+   "bytes": 7629541,
+   "sha256": "e04afd971b5b01f0b1251c1be016973c2e1a56f5a127470bcfb704b2442867e6"
+  },
+  "known-film-20261203.mp4": {
+   "bytes": 7142911,
+   "sha256": "a37d3797d14a74f7d87f8020a43215e5c54a224543de5e540b50ff1bcd95cca8"
+  },
+  "known-hero-20261203.png": {
+   "bytes": 198508,
+   "sha256": "600869cbea84786fd8247230f1a41c1f7302c9ad5acefd1ed942f624d14c591b"
+  },
+  "known-mascot.svg": {
+   "bytes": 2849,
+   "sha256": "6a817bb836cd2b31f2c6726a606bfe1993629402a13a35ac8f01c84e89da0119"
+  },
+  "known-poster-20261203.png": {
+   "bytes": 324089,
+   "sha256": "717bde81a31cbf245f0370aa77c40c8c7329d7f09b0550adfc4e9a553c2076ca"
+  },
+  "known-qr.png": {
+   "bytes": 7846,
+   "sha256": "393a170e5a0465e00c4551972f8dfc848f70d55ae9e8fd42a2491b0d4ae74955"
+  },
+  "known-showcase-20261203-manifest.json": {
+   "bytes": 1279,
+   "sha256": "da70314ecfee7ad892cbcd57bf5de573f22bbdfba7298d7f1800a474bcafa412"
+  },
+  "known-teaser-20261203.gif": {
+   "bytes": 2693122,
+   "sha256": "d2699e9daa54de9379a6a68072a8fd26a7817fd10a856c56f43778ad48115c10"
+  }
+ }
+}

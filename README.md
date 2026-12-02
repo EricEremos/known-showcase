@@ -1,16 +1,18 @@
-<p align="center"><img src="assets/known-mascot.svg" alt="Known, the mascot" width="120"></p>
+<a href="https://known-app-omega.vercel.app"><img src="assets/known-hero-20261203.png" width="100%" alt="Known. Tell it once. Be known everywhere you fly. Beside the headline, a phone shows Known's reply: Done, I will remember this for every trip, and Mei's plan: wheelchair to the aircraft door, unhurried help explained to Mei first, and a quiet place to wait, saved to memory."></a>
 
-<h1 align="center">Known</h1>
-
-<p align="center"><strong>Tell Cathay once. Be known everywhere.</strong></p>
-
-<p align="center">A personal AI voice assistant inside the Cathay Pacific app for passengers who need assistance. It remembers what helps, so a family never has to explain again.</p>
+<p align="center"><b>A personal AI voice assistant inside the Cathay Pacific app for passengers who need assistance.<br>It remembers what helps, so a family never has to explain again.</b></p>
 
 <p align="center"><strong>Cathay Hackathon 2026 · Student Track · First Runner-up</strong><br>Team E497 · Premium Travel</p>
 
-<p align="center"><a href="https://known-app-omega.vercel.app"><b>Try the prototype</b></a><br><sub>Opens a rebuilt Cathay app with a trip booked for tonight. Tap the round Known button.</sub></p>
+<p align="center"><a href="https://known-app-omega.vercel.app"><b>Try the prototype →</b></a> · <a href="assets/known-film-20261203.mp4">Watch the 17-second film</a> · <a href="assets/known-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/known-poster-20261203.png">Poster</a><br><sub>The prototype opens a rebuilt Cathay app with a trip booked for tonight. Tap the round Known button.</sub></p>
 
-<p align="center"><img src="assets/known-deck-01.jpg" alt="Known: tell Cathay once, be known everywhere" width="100%"></p>
+<p align="center"><a href="assets/known-film-20261203.mp4"><img src="assets/known-teaser-20261203.gif" width="100%" alt="Six seconds of the film: a parent's request becomes Mei's plan, three needs said once, saved to memory with only necessary information passed to staff."></a></p>
+
+<img src="assets/known-feature-1-20261203.png" width="100%" alt="Say it once. Known working on a parent's request about Mei, then Mei's plan with wheelchair help, unhurried help and a quiet place to wait.">
+
+<img src="assets/known-feature-2-20261203.png" width="100%" alt="Seven skills. The Cathay app home with the Known button, and Known's list of skills: listen and plan, arrange help, calm places, calm route, gate watch, keep family posted and calm mode.">
+
+<img src="assets/known-feature-3-20261203.png" width="100%" alt="A quiet place, close by. A quiet toilet one minute away on the terminal map, accessible and free now, from flight times and people counters, counts only, no faces.">
 
 ## The case
 
