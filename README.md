@@ -82,16 +82,9 @@ Try saying "Find a quiet toilet near our gate" or "Have they boarded yet?"
 </tr>
 </table>
 
-## How it is built
-
-- **App:** Vite and plain JavaScript, with an Express server for the AI calls, deployed on Vercel.
-- **Voice:** one Gemini call transcribes the speech, picks the skill and writes Known's reply; Gemini text-to-speech reads it aloud, and the words on screen keep time with the voice.
-- **Mascot and cards:** GSAP animation on SVG, shared between the deck and the app.
-- **Map:** three.js, with routes, minutes and metres taken from the map's own walking graph of the terminal.
-
 ## Team and status
 
-Known was built by Team E497 for Cathay Hackathon 2026, where it received Student Track First Runner-up. The prototype above is the team's hackathon submission. After the hackathon, Hyunjun Kim continued the work as a standalone accessible-departure service that runs without an airline app or account; it is verified locally and not yet deployed. The source code is private.
+Known was built by Team E497 for Cathay Hackathon 2026, where it received Student Track First Runner-up. The prototype above is the team's hackathon submission. Since the hackathon, Hyunjun Kim has carried it on as a standalone accessible-departure service that works without an airline app or account; it is in development.
 
 ---
 
