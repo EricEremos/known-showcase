@@ -63,12 +63,12 @@
    "sha256": "fa718b50e21bf1491de7c29a6c3fbd6b4b1aa9adbcabbff7264242100116fad4"
   },
   "known-film-20261203-9x16.mp4": {
-   "bytes": 7629541,
-   "sha256": "e04afd971b5b01f0b1251c1be016973c2e1a56f5a127470bcfb704b2442867e6"
+   "bytes": 7687460,
+   "sha256": "b2fc84e9e591d214055f5a686d536f05f40d0143158787445934cf8949d0d0a7"
   },
   "known-film-20261203.mp4": {
-   "bytes": 7142911,
-   "sha256": "a37d3797d14a74f7d87f8020a43215e5c54a224543de5e540b50ff1bcd95cca8"
+   "bytes": 7190541,
+   "sha256": "a3a8cdef518f083f42c1b12752cbbb125a90b74d06bca4525e8719f9a9be4f0c"
   },
   "known-hero-20261203.png": {
    "bytes": 198508,
@@ -91,8 +91,8 @@
    "sha256": "da70314ecfee7ad892cbcd57bf5de573f22bbdfba7298d7f1800a474bcafa412"
   },
   "known-teaser-20261203.gif": {
-   "bytes": 2693122,
-   "sha256": "d2699e9daa54de9379a6a68072a8fd26a7817fd10a856c56f43778ad48115c10"
+   "bytes": 2836060,
+   "sha256": "35e8651e42b5511f682ff2f06cae1ce3ee7639437eab23936c4d08ea900fe425"
   }
  }
 }
