@@ -6,6 +6,12 @@
 
 <p align="center"><a href="https://known-app-omega.vercel.app"><b>Try the prototype →</b></a> · <a href="assets/known-film-20261203.mp4">Watch the 17-second film</a> · <a href="assets/known-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/known-poster-20261203.png">Poster</a><br><sub>The prototype opens a rebuilt Cathay app with a trip booked for tonight. Tap the round Known button.</sub></p>
 
+## My contribution
+
+I directed the design of a standalone version of Known to help travellers prepare for an accessible departure from Hong Kong International Airport. Travellers can edit their assistance preferences and choose what goes into their brief before sharing it. The standalone version runs without an airline app or account and is in development.
+
+I also published the team's pitch showcase, bringing the live demo, offline deck, one-page brief and five-minute walkthrough together so readers can follow the passenger journey. [Explore the pitch materials](https://github.com/EricEremos/known-cathay-hackathon/tree/9f712cb8f104e6ebaaf0fb428eee2d82b7fa0aae).
+
 <p align="center"><a href="assets/known-film-20261203.mp4"><img src="assets/known-teaser-20261203.gif" width="100%" alt="Six seconds of the film: a parent's request becomes Mei's plan, three needs said once, saved to memory with only necessary information passed to staff."></a></p>
 
 <img src="assets/known-feature-1-20261203.png" width="100%" alt="Say it once. Known working on a parent's request about Mei, then Mei's plan with wheelchair help, unhurried help and a quiet place to wait.">
@@ -84,7 +90,7 @@ Try saying "Find a quiet toilet near our gate" or "Have they boarded yet?"
 
 ## Team and status
 
-Known was built by Team E497 for Cathay Hackathon 2026, where it received Student Track First Runner-up. The prototype above is the team's hackathon submission. Since the hackathon, Hyunjun Kim has carried it on as a standalone accessible-departure service that works without an airline app or account; it is in development.
+Known was built by Team E497 for Cathay Hackathon 2026, where it received Student Track First Runner-up. The prototype above is the team's hackathon submission.
 
 ---
 
